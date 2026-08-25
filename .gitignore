@@ -1,0 +1,21 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*.class
+
+# Large Models & Weights
+models/*.pt
+models/yolov8n.pt
+
+# Data & Logs
+data/*.db
+*.log
+
+# IDE Files
+.vscode/
+.idea/
